@@ -1,0 +1,94 @@
+html {
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    font-family: 'Helvetica Neue', sans-serif;
+}
+
+.calculator {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 300px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.calculator-screen {
+    width: 100%;
+    height: 80px;
+    background-color: #252525;
+    color: #fff;
+    text-align: right;
+    padding: 10px 20px;
+    font-size: 3.5rem;
+    border: none;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    box-sizing: border-box;
+}
+
+.calculator-keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 1px;
+    background-color: #dcdcdc;
+    padding: 1px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+button {
+    height: 60px;
+    background-color: #fff;
+    border: 1px solid #dcdcdc;
+    font-size: 2.5rem;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #e0e0e0;
+}
+
+.operator {
+    background-color: #f7922d;
+    color: #fff;
+}
+
+.operator:hover {
+    background-color: #e6811c;
+}
+
+.equal-sign {
+    grid-column: -2 / -1; /* Spans the last two columns */
+    background-color: #28a745;
+    color: #fff;
+    height: 121px; /* To fill the space next to 0 and . */
+    grid-row: 2 / span 2; /* Adjust based on your layout if needed */
+}
+
+.equal-sign:hover {
+    background-color: #218838;
+}
+
+.all-clear {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.all-clear:hover {
+    background-color: #c82333;
+}
